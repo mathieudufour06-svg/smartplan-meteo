@@ -5792,7 +5792,7 @@ function buildJobCard(task, w, jobsDef, opts) {
   meta.push('<span>' + esc(jd.short || jd.name) + '</span>');
   if (task.location) {
     if (task.geoLat && task.geoLon) {
-      meta.push('<span class="job-loc-link" onclick="event.stopPropagation();openMapsModal(' + task.geoLat + ',' + task.geoLon + ',' + JSON.stringify(task.location) + ')">🗺️ ' + esc(task.location) + '</span>');
+      meta.push('<span class="job-loc-link" onclick="event.stopPropagation();openMapsModal(' + task.geoLat + ',' + task.geoLon + ',' + esc(JSON.stringify(task.location)) + ')">🗺️ ' + esc(task.location) + '</span>');
     } else {
       meta.push('<span>' + esc(task.location) + '</span>');
     }

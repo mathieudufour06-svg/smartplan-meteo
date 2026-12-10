@@ -7404,7 +7404,7 @@ function _ddBuildJobDossier(t, day, jobsDef) {
 
   // Hero photo banner — first photo displayed before all sections
   if (photos.length) {
-    html += '<img class="dj-hero-photo" src="' + esc(photos[0]) + '" alt="" onclick="openPhotoLightbox(' + JSON.stringify(photos) + ',0)">';
+    html += '<img class="dj-hero-photo" src="' + esc(photos[0]) + '" alt="" onclick="openPhotoLightbox(' + esc(JSON.stringify(photos)) + ',0)">';
   }
 
   html += '<header class="dj-head">'
